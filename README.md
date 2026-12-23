@@ -1,6 +1,6 @@
 # Mine to Millions · Wiki
 
-Plan your first city plot in Mine to Millions by TamokeIO. Compare 10 jobs, calculate wages, check shop prices and explore Prestige rewards.
+Plan your first city plot in Mine to Millions by Tamoke. Compare 10 jobs, calculate wages, check shop prices and explore Prestige rewards.
 
 [Open the wiki](https://tamokeio.github.io/mine-to-millions/) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mine-to-millions) · [Release files](https://www.curseforge.com/minecraft/mc-mods/mine-to-millions/files/all)
 
